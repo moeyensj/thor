@@ -24,8 +24,8 @@ classifiers = [
 keywords = ["astronomy", "astrophysics", "space", "science", "asteroids", "comets", "solar system"]
 
 dependencies = [
-    "adam-core>=0.5.4",
-    "adam-assist>=0.3.6",
+    "adam-core>=0.5.4,<0.5.7",
+    "adam-assist>=0.3.6,<0.4",
     "astropy>=5.3.1",
     "astroquery",
     "difi>=2.0rc3",
@@ -57,12 +57,12 @@ build-backend = "pdm.backend"
 
 [project.optional-dependencies]
 dev = [
-    "black",
+    "black>=26,<27",
     "ipython",
     "jupyter",
     "ipykernel",
     "matplotlib",
-    "isort",
+    "isort<10",
     "mypy",
     "pdm",
     "pytest-benchmark",
@@ -71,7 +71,7 @@ dev = [
     "pytest-mock",
     "pytest-memray",
     "pytest",
-    "ruff>=0.15.4",
+    "ruff>=0.15.4,<0.16",
     "ipdb>=0.13.13",
 ]
 
